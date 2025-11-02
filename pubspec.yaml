@@ -1,0 +1,42 @@
+name: cc_tracker
+description: Credit Card Payment Tracker
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  intl: ^0.19.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  uuid: ^4.3.3
+  image_picker: ^1.0.7
+  google_generative_ai: ^0.2.2
+  path_provider: ^2.1.2
+  flutter_launcher_icons: ^0.14.4
+  lottie: ^3.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.8
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icons/
+    - assets/animations/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/icon_512.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#6200EE"
+  adaptive_icon_foreground: "assets/icons/icon_512.png"
